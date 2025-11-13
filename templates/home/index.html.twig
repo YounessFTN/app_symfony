@@ -1,0 +1,12 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Home{% endblock %}
+
+{% block body %}
+    <h1>Page Home</h1>
+    <p>
+        {% for name in names %}
+            {{ name }}{% if not loop.last %} et {% endif %}
+        {% endfor %}
+    </p>
+{% endblock %}
